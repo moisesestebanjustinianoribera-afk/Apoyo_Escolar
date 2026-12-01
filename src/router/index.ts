@@ -6,7 +6,7 @@ import HomePage from '../views/HomePage.vue';
 const routes: RouteRecordRaw[] = [
   {
     path: '/',
-    redirect: '/estudiantes',
+    redirect: '/home',
   },
   {
     path: '/home',
@@ -16,24 +16,23 @@ const routes: RouteRecordRaw[] = [
   {
     path: '/estudiantes',
     name: 'Estudiantes',
-    component: () => import('../views/Registro/Estudiante.vue'),
+    component: () => import('../views/EstudiantesPage.vue'),
   },
-    {
+  {
     path: '/usuarios',
     name: 'Usuarios',
-    component: () => import('../views/Registro/Usuario.vue'),
+    component: () => import('../views/UsuariosPage.vue'),
   },
   {
     path: '/escuela',
     name: 'Escuela',
-    component: () => import('../views/Registro/Escuela.vue'),
+    component: () => import('../views/EscuelaPage.vue'),
   },
-   {
+  {
     path: '/libro',
     name: 'Libro',
-    component: () => import('../views/Registro/Libro.vue'),
+    component: () => import('../views/LibroPage.vue'),
   },
- 
 ];
 
 const router = createRouter({
